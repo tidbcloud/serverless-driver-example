@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@prisma/client": "^5.11.0",
-    "@tidbcloud/prisma-adapter": "5.11.0",
+    "@tidbcloud/prisma-adapter": "5.20.0",
     "@tidbcloud/serverless": "^0.1.0"
   }
 }
